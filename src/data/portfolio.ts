@@ -20,6 +20,13 @@ export interface ProjetoPortfolio {
 
 export const portfolio: readonly ProjetoPortfolio[] = [
   {
+    nome: "Alambique do Paulinho",
+    categoria: "Landing page",
+    descricao:
+      "Página de apresentação de cachaças artesanais, açúcar orgânico e rapadura feitos na Fazenda Cêrco, em Correntina (BA), com animação do alambique e pedidos pelo WhatsApp.",
+    url: "https://neurolab-dev.github.io/alambique-do-paulinho",
+  },
+  {
     nome: "AMBTO",
     categoria: "Institucional",
     descricao:
@@ -39,13 +46,6 @@ export const portfolio: readonly ProjetoPortfolio[] = [
     descricao:
       "Página de conversão para reconstrução não cirúrgica do lóbulo da orelha com jato de plasma.",
     url: "https://tainabatista.github.io/lp-lobuloplastia/",
-  },
-  {
-    nome: "Furo de orelha — adulto",
-    categoria: "Landing page",
-    descricao:
-      "Página de conversão para piercing auricular em adultos, com agulha estéril e joia de titânio grau implante.",
-    url: "https://tainabatista.github.io/lp-furoadulto/",
   },
   {
     nome: "Furo de orelha — bebê",
